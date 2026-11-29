@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account Access · Experiment 9</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="panel"><p class="eyebrow">WEEK 9 · EXPERIMENT 9</p><h1>Account access</h1><p class="intro">Create an account, sign in, and view a protected profile.</p>
+<div class="tabs"><button class="tab active" data-view="login">Log in</button><button class="tab" data-view="register">Register</button></div>
+<form id="auth-form"><label id="name-wrap" hidden>Full name<input name="name" autocomplete="name"></label><label>Email address<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="current-password"></label><button class="primary" type="submit" id="submit">Log in</button></form>
+<section id="profile" hidden><h2>Your profile</h2><p id="profile-copy"></p><button class="secondary" id="logout">Log out</button></section><p id="message" role="status"></p><p class="foot">Passwords are hashed. The session token is stored in an HTTP-only cookie.</p></main><script src="app.js"></script></body></html>
